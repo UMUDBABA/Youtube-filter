@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Channel + Tag Filter",
+  "version": "1.0",
+  "description": "Belirli bir kanal ve kelimeye göre YouTube arama sonuçlarını filtreler.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
